@@ -1,68 +1,59 @@
 {
   "name": "Christine",
   "window": {
-    "start": "30 juillet 2026",
-    "end": "29 août 2026"
+    "start": "29 octobre 2026",
+    "end": "28 novembre 2026"
   },
   "stats": {
-    "visites": 2,
-    "top_category": "Soins Duo",
-    "economies_chf": 145,
-    "economies_total_chf": 145
+    "visites": 1,
+    "top_category": "Coiffure",
+    "economies_chf": 80,
+    "economies_total_chf": 225
   },
   "visites": [
     {
-      "etab_name": "La Coifferie",
+      "etab_name": "EUPHORIA HAIR & BEAUTY STUDIO",
       "category": "Coiffure",
       "canton": "Genève",
       "visit_count": 1,
-      "last_visit_fr": "26 août 2026",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/la-coifferie-3.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/la-coifferie-3/"
-    },
-    {
-      "etab_name": "SPA BY CLARINS - HÔTEL MONT-BLANC CHAMONIX",
-      "category": "Soins Duo",
-      "canton": null,
-      "visit_count": 1,
-      "last_visit_fr": "7 août 2026",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/spa-by-clarins.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/spa-by-clarins/"
+      "last_visit_fr": "19 novembre 2026",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/euphoria-beauty-studio.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/euphoria-beauty-studio/"
     }
   ],
   "recos": [
     {
       "slot": "favorite_category",
-      "badge": "Encore plus de Soins Duo",
-      "etab_name": "Centre de bien-être J&J",
-      "category": "Soins Duo",
-      "canton": null,
+      "badge": "Encore plus de Coiffure",
+      "etab_name": "Parallèles Coiffure",
+      "category": "Coiffure",
+      "canton": "Genève",
       "night_only": false,
-      "blurb": "Le centre de bien-être à La Tour-de-Peilz. Technologies de pointe, soins ciblés et accompagnement attentif pour une beauté qui se voit autant qu'elle se ressent.",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/centre-de-bien-etre-jj.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/centre-de-bien-etre-jj/"
+      "blurb": "Parallèles, salon en triplex aux produits Davines exclusivement. Équipe jeune et trendy, ambiance détendue, écologie en arrière-plan.",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/paralleles-coiffure.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/paralleles-coiffure/"
     },
     {
       "slot": "same_canton",
-      "badge": "Une découverte pour vous",
-      "etab_name": "1er Acte Coiffure",
+      "badge": "À deux pas de chez vous",
+      "etab_name": "CLINIQUE LA JOUVENCE GENÈVE",
       "category": "Soins Hommes",
-      "canton": "Vaud",
+      "canton": "Genève",
       "night_only": false,
-      "blurb": "Au cœur de Lausanne, le salon contemporain de Roberto et son équipe joue la tendance, le savoir-faire et le conseil sur-mesure, entre détente et identité.",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/1er-acte-coiffure.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/1er-acte-coiffure/"
+      "blurb": "La Clinique La Jouvence à Genève. Approche personnalisée selon chaque type de peau, conseils sur-mesure : la médecine esthétique à l'écoute.",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/clinique-la-jouvence-geneve.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/clinique-la-jouvence-geneve/"
     },
     {
       "slot": "novelty",
       "badge": "Nouveauté du réseau",
-      "etab_name": "HÔTEL NENDAZ 4 VALLÉES",
-      "category": "Hôtels",
-      "canton": "Valais",
-      "night_only": true,
-      "blurb": "Au cœur de Haute-Nendaz et du domaine skiable des 4 Vallées, l'Hôtel Nendaz 4 Vallées & Spa marie style valaisan contemporain, atmosphère authentique et un spa d'exception de 2'200 m².",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/bpnight-hotel-nendaz-4-vallees.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/bpnight-hotel-nendaz-4-vallees/"
+      "etab_name": "CLARINS BOUTIQUE & SKIN SPA VEVEY",
+      "category": "Massage",
+      "canton": null,
+      "night_only": false,
+      "blurb": null,
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/boutique-skin-spa-clarins-vevey.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/boutique-skin-spa-clarins-vevey/"
     }
   ]
 }

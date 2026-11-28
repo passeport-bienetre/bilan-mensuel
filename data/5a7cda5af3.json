@@ -1,33 +1,33 @@
 {
   "name": "Monika",
   "window": {
-    "start": "29 août 2026",
-    "end": "28 septembre 2026"
+    "start": "29 octobre 2026",
+    "end": "28 novembre 2026"
   },
   "stats": {
     "visites": 2,
     "top_category": "Lausanne région",
-    "economies_chf": 125,
-    "economies_total_chf": 250
+    "economies_chf": 185,
+    "economies_total_chf": 435
   },
   "visites": [
     {
-      "etab_name": "Guess What",
+      "etab_name": "Salon Privé Ecublens",
       "category": "Soins Hommes",
       "canton": "Vaud",
       "visit_count": 1,
-      "last_visit_fr": "9 septembre 2026",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/guess-what-3.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/guess-what-3/"
+      "last_visit_fr": "21 novembre 2026",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/salon-prive-ecublens.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/salon-prive-ecublens/"
     },
     {
-      "etab_name": "Nail Café",
-      "category": "Epilation",
+      "etab_name": "EVERNESS <br>Hôtel & Resort",
+      "category": "Lausanne région",
       "canton": "Vaud",
       "visit_count": 1,
-      "last_visit_fr": "2 septembre 2026",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/nail-cafe.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/nail-cafe/"
+      "last_visit_fr": "20 novembre 2026",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/everness-resort.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/everness-resort/"
     }
   ],
   "recos": [
@@ -56,13 +56,13 @@
     {
       "slot": "novelty",
       "badge": "Nouveauté du réseau",
-      "etab_name": "HÔTEL NENDAZ 4 VALLÉES",
-      "category": "Hôtels",
-      "canton": "Valais",
-      "night_only": true,
-      "blurb": "Au cœur de Haute-Nendaz et du domaine skiable des 4 Vallées, l'Hôtel Nendaz 4 Vallées & Spa marie style valaisan contemporain, atmosphère authentique et un spa d'exception de 2'200 m².",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/bpnight-hotel-nendaz-4-vallees.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/bpnight-hotel-nendaz-4-vallees/"
+      "etab_name": "CLARINS BOUTIQUE & SKIN SPA VEVEY",
+      "category": "Massage",
+      "canton": null,
+      "night_only": false,
+      "blurb": null,
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/boutique-skin-spa-clarins-vevey.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/boutique-skin-spa-clarins-vevey/"
     }
   ]
 }

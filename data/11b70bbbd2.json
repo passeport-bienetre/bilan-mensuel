@@ -1,32 +1,43 @@
 {
   "name": "Jessy",
   "window": {
-    "start": "28 septembre 2026",
-    "end": "28 octobre 2026"
+    "start": "29 octobre 2026",
+    "end": "28 novembre 2026"
   },
   "stats": {
     "visites": 1,
-    "top_category": "Lausanne région",
-    "economies_chf": 70,
-    "economies_total_chf": 356
+    "top_category": "Soins Duo",
+    "economies_chf": 80,
+    "economies_total_chf": 436
   },
   "visites": [
     {
-      "etab_name": "Maison Perle",
-      "category": "Lausanne région",
+      "etab_name": "Spa La Santé, Bulles de Champagne",
+      "category": "Soins Duo",
       "canton": "Vaud",
       "visit_count": 1,
-      "last_visit_fr": "17 octobre 2026",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/maison-perle.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/maison-perle/"
+      "last_visit_fr": "14 novembre 2026",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/la-sante-a-champagne.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/la-sante-a-champagne/"
     }
   ],
   "recos": [
     {
       "slot": "favorite_category",
-      "badge": "Encore plus de Lausanne région",
+      "badge": "Encore plus de Soins Duo",
+      "etab_name": "Chalet Royalp Hôtel & Spa",
+      "category": "Soins Duo",
+      "canton": "Vaud",
+      "night_only": false,
+      "blurb": "Le Spa by RoyAlp dans les alpes vaudoises. 1200 m², 6 cabines dont une suite duo, terrasse extérieure, soins Cellcosmet et Cinq Mondes : la cure d'oxygène signée.",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/chalet-royalp-hotel-spa.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/chalet-royalp-hotel-spa/"
+    },
+    {
+      "slot": "same_canton",
+      "badge": "À deux pas de chez vous",
       "etab_name": "1er Acte Coiffure",
-      "category": "Lausanne région",
+      "category": "Soins Hommes",
       "canton": "Vaud",
       "night_only": false,
       "blurb": "Au cœur de Lausanne, le salon contemporain de Roberto et son équipe joue la tendance, le savoir-faire et le conseil sur-mesure, entre détente et identité.",
@@ -34,26 +45,15 @@
       "etab_url_public": "https://www.bodypass.ch/etablissements/1er-acte-coiffure/"
     },
     {
-      "slot": "same_canton",
-      "badge": "À deux pas de chez vous",
-      "etab_name": "Chalet Royalp Hôtel & Spa",
-      "category": "Massage",
-      "canton": "Vaud",
-      "night_only": false,
-      "blurb": "Le Spa by RoyAlp dans les alpes vaudoises. 1200 m², 6 cabines dont une suite duo, terrasse extérieure, soins Cellcosmet et Cinq Mondes : la cure d'oxygène signée.",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/chalet-royalp-hotel-spa.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/chalet-royalp-hotel-spa/"
-    },
-    {
       "slot": "novelty",
       "badge": "Nouveauté du réseau",
-      "etab_name": "CHALET ROYALP HÔTEL & SPA",
-      "category": "Hôtels",
-      "canton": "Vaud",
-      "night_only": true,
-      "blurb": "Le Spa by RoyAlp dans les alpes vaudoises. 1200 m², 6 cabines dont une suite duo, terrasse extérieure, soins Cellcosmet et Cinq Mondes : la cure d'oxygène signée.",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/chalet-royalp-hotel-spa.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/chalet-royalp-hotel-spa/"
+      "etab_name": "CLARINS BOUTIQUE & SKIN SPA VEVEY",
+      "category": "Massage",
+      "canton": null,
+      "night_only": false,
+      "blurb": null,
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/boutique-skin-spa-clarins-vevey.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/boutique-skin-spa-clarins-vevey/"
     }
   ]
 }
