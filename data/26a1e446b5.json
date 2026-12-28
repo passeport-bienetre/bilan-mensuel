@@ -1,68 +1,68 @@
 {
   "name": "Jennifer",
   "window": {
-    "start": "30 juillet 2026",
-    "end": "29 août 2026"
+    "start": "28 novembre 2026",
+    "end": "28 décembre 2026"
   },
   "stats": {
     "visites": 2,
-    "top_category": "Epilation",
-    "economies_chf": 150,
-    "economies_total_chf": 590
+    "top_category": "Soins du Visage",
+    "economies_chf": 180,
+    "economies_total_chf": 770
   },
   "visites": [
     {
-      "etab_name": "The Wax Bar Genève",
-      "category": "Epilation",
+      "etab_name": "MAISON FLEURS DE COTON",
+      "category": "Future Maman",
       "canton": "Genève",
       "visit_count": 1,
-      "last_visit_fr": "22 août 2026",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/the-wax-bar-geneve.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/the-wax-bar-geneve/"
+      "last_visit_fr": "19 décembre 2026",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/_default.jpg",
+      "etab_url_public": null
     },
     {
-      "etab_name": "LE CENTRE GENÈVE BY CHARLINE",
-      "category": "Epilation",
+      "etab_name": "GLOW IN GENEVA",
+      "category": "Soins du Visage",
       "canton": "Genève",
       "visit_count": 1,
-      "last_visit_fr": "8 août 2026",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/le-centre-geneve-by-charline.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/le-centre-geneve-by-charline/"
+      "last_visit_fr": "4 décembre 2026",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/glow-in-geneva.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/glow-in-geneva/"
     }
   ],
   "recos": [
     {
       "slot": "favorite_category",
-      "badge": "Encore plus de Epilation",
-      "etab_name": "BEAUTY B",
-      "category": "Epilation",
+      "badge": "Encore plus de Soins du Visage",
+      "etab_name": "CLINIQUE LA JOUVENCE GENÈVE",
+      "category": "Soins du Visage",
       "canton": "Genève",
       "night_only": false,
-      "blurb": "L'experte de l'épilation au fil à Carouge, formée au Maroc, en Malaisie et aux Émirats. Rehaussement de cils, sourcils, la Passion du Regard : la précision à l'œil.",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/bv-institut.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/bv-institut/"
+      "blurb": "La Clinique La Jouvence à Genève. Approche personnalisée selon chaque type de peau, conseils sur-mesure : la médecine esthétique à l'écoute.",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/clinique-la-jouvence-geneve.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/clinique-la-jouvence-geneve/"
     },
     {
       "slot": "same_canton",
       "badge": "À deux pas de chez vous",
-      "etab_name": "Blossom Institut",
+      "etab_name": "19th AVENUE - Versonnex",
       "category": "Soins Hommes",
       "canton": "Genève",
       "night_only": false,
-      "blurb": "L'institut genevois spécialiste visage, mené par Nadège. Plus de dix ans de soins faciaux et de massages pointus au service d'une beauté naturelle.",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/blossom-institut.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/blossom-institut/"
+      "blurb": "19th Avenue, ligne genevoise imaginée par Pascale Combettes et Andreas Gleichweit en 2001. Quatre salons et quatre équipes : coloristes spécialisés, lissage, extensions et botox capillaire.",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/versonnex.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/versonnex/"
     },
     {
       "slot": "novelty",
       "badge": "Nouveauté du réseau",
-      "etab_name": "HÔTEL NENDAZ 4 VALLÉES",
-      "category": "Hôtels",
-      "canton": "Valais",
-      "night_only": true,
-      "blurb": "Au cœur de Haute-Nendaz et du domaine skiable des 4 Vallées, l'Hôtel Nendaz 4 Vallées & Spa marie style valaisan contemporain, atmosphère authentique et un spa d'exception de 2'200 m².",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/bpnight-hotel-nendaz-4-vallees.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/bpnight-hotel-nendaz-4-vallees/"
+      "etab_name": "CLARINS BOUTIQUE & SKIN SPA VEVEY",
+      "category": "Massage",
+      "canton": null,
+      "night_only": false,
+      "blurb": null,
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/boutique-skin-spa-clarins-vevey.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/boutique-skin-spa-clarins-vevey/"
     }
   ]
 }

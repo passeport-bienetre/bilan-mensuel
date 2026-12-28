@@ -1,36 +1,46 @@
 {
   "name": "Soukayna",
   "window": {
-    "start": "28 juin 2026",
-    "end": "28 juillet 2026"
+    "start": "28 novembre 2026",
+    "end": "28 décembre 2026"
   },
   "stats": {
-    "visites": 1,
+    "visites": 2,
     "top_category": "Soins Hommes",
-    "economies_chf": 60,
-    "economies_total_chf": 525
+    "economies_chf": 180,
+    "economies_total_chf": 705
   },
   "visites": [
     {
-      "etab_name": "Swiss Beauty Studio",
-      "category": "Soins Hommes",
+      "etab_name": "MAISON FLEURS DE COTON",
+      "category": "Future Maman",
       "canton": "Genève",
       "visit_count": 1,
-      "last_visit_fr": "14 juillet 2026",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/swiss-beauty-studio.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/swiss-beauty-studio/"
+      "last_visit_fr": "22 décembre 2026",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/_default.jpg",
+      "etab_url_public": null
+    },
+    {
+      "etab_name": "LE CENTRE GENÈVE BY CHARLINE",
+      "category": "Epilation",
+      "canton": "Genève",
+      "visit_count": 1,
+      "last_visit_fr": "15 décembre 2026",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/le-centre-geneve-by-charline.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/le-centre-geneve-by-charline/"
     }
   ],
   "recos": [
     {
       "slot": "favorite_category",
       "badge": "Encore plus de Soins Hommes",
-      "etab_name": "BEAUTY B",
+      "etab_name": "19th AVENUE - Versonnex",
       "category": "Soins Hommes",
       "canton": "Genève",
-      "blurb": "L'experte de l'épilation au fil à Carouge, formée au Maroc, en Malaisie et aux Émirats. Rehaussement de cils, sourcils, la Passion du Regard : la précision à l'œil.",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/bv-institut.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/bv-institut/"
+      "night_only": false,
+      "blurb": "19th Avenue, ligne genevoise imaginée par Pascale Combettes et Andreas Gleichweit en 2001. Quatre salons et quatre équipes : coloristes spécialisés, lissage, extensions et botox capillaire.",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/versonnex.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/versonnex/"
     },
     {
       "slot": "same_canton",
@@ -38,6 +48,7 @@
       "etab_name": "Corps Sains",
       "category": "Future Maman",
       "canton": "Genève",
+      "night_only": false,
       "blurb": "Le centre au quartier St-Gervais à Genève. Relooking, nutrithérapie et massages pour prendre soin du corps et de l'esprit en toute discrétion.",
       "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/corps-sains.jpg",
       "etab_url_public": "https://www.bodypass.ch/etablissements/corps-sains/"
@@ -45,12 +56,13 @@
     {
       "slot": "novelty",
       "badge": "Nouveauté du réseau",
-      "etab_name": "CHANDOLIN BOUTIQUE HÔTEL",
-      "category": "Hôtels",
+      "etab_name": "CLARINS BOUTIQUE & SKIN SPA VEVEY",
+      "category": "Massage",
       "canton": null,
-      "blurb": "L'Altitude Wellness du Chandolin Boutique Hotel, à 2000m d'altitude. Hammam, sauna, baie vitrée panoramique et soins signature Belle Luce en sommet valaisan.",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/chandolin-boutique-hotel.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/chandolin-boutique-hotel/"
+      "night_only": false,
+      "blurb": null,
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/boutique-skin-spa-clarins-vevey.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/boutique-skin-spa-clarins-vevey/"
     }
   ]
 }

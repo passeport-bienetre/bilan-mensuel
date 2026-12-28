@@ -1,43 +1,41 @@
 {
   "name": "Stephanie",
   "window": {
-    "start": "30 juillet 2026",
-    "end": "29 août 2026"
+    "start": "28 novembre 2026",
+    "end": "28 décembre 2026"
   },
   "stats": {
-    "visites": 1,
-    "top_category": "Soins Hommes",
-    "economies_chf": 100,
-    "economies_total_chf": 400
+    "visites": 2,
+    "top_category": "Massage",
+    "economies_chf": 172,
+    "economies_total_chf": 472
   },
   "visites": [
     {
-      "etab_name": "Blossom Institut",
-      "category": "Soins Hommes",
+      "etab_name": "CLARINS BOUTIQUE & SKIN SPA GENÈVE",
+      "category": "Massage",
       "canton": "Genève",
       "visit_count": 1,
-      "last_visit_fr": "21 août 2026",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/blossom-institut.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/blossom-institut/"
+      "last_visit_fr": "4 décembre 2026",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/clarins-boutique-geneve.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/clarins-boutique-geneve/"
+    },
+    {
+      "etab_name": "THE SPA GENEVA",
+      "category": "Epilation",
+      "canton": "Genève",
+      "visit_count": 1,
+      "last_visit_fr": "4 décembre 2026",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/the-spa-geneva.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/the-spa-geneva/"
     }
   ],
   "recos": [
     {
       "slot": "favorite_category",
-      "badge": "Encore plus de Soins Hommes",
-      "etab_name": "BEAUTY B",
-      "category": "Soins Hommes",
-      "canton": "Genève",
-      "night_only": false,
-      "blurb": "L'experte de l'épilation au fil à Carouge, formée au Maroc, en Malaisie et aux Émirats. Rehaussement de cils, sourcils, la Passion du Regard : la précision à l'œil.",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/bv-institut.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/bv-institut/"
-    },
-    {
-      "slot": "same_canton",
-      "badge": "À deux pas de chez vous",
+      "badge": "Encore plus de Massage",
       "etab_name": "Corps Sains",
-      "category": "Future Maman",
+      "category": "Massage",
       "canton": "Genève",
       "night_only": false,
       "blurb": "Le centre au quartier St-Gervais à Genève. Relooking, nutrithérapie et massages pour prendre soin du corps et de l'esprit en toute discrétion.",
@@ -45,15 +43,26 @@
       "etab_url_public": "https://www.bodypass.ch/etablissements/corps-sains/"
     },
     {
+      "slot": "same_canton",
+      "badge": "À deux pas de chez vous",
+      "etab_name": "19th AVENUE - Versonnex",
+      "category": "Soins Hommes",
+      "canton": "Genève",
+      "night_only": false,
+      "blurb": "19th Avenue, ligne genevoise imaginée par Pascale Combettes et Andreas Gleichweit en 2001. Quatre salons et quatre équipes : coloristes spécialisés, lissage, extensions et botox capillaire.",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/versonnex.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/versonnex/"
+    },
+    {
       "slot": "novelty",
       "badge": "Nouveauté du réseau",
-      "etab_name": "HÔTEL NENDAZ 4 VALLÉES",
-      "category": "Hôtels",
-      "canton": "Valais",
-      "night_only": true,
-      "blurb": "Au cœur de Haute-Nendaz et du domaine skiable des 4 Vallées, l'Hôtel Nendaz 4 Vallées & Spa marie style valaisan contemporain, atmosphère authentique et un spa d'exception de 2'200 m².",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/bpnight-hotel-nendaz-4-vallees.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/bpnight-hotel-nendaz-4-vallees/"
+      "etab_name": "CLARINS BOUTIQUE & SKIN SPA VEVEY",
+      "category": "Massage",
+      "canton": null,
+      "night_only": false,
+      "blurb": null,
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/boutique-skin-spa-clarins-vevey.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/boutique-skin-spa-clarins-vevey/"
     }
   ]
 }

@@ -1,48 +1,48 @@
 {
   "name": "Pauline",
   "window": {
-    "start": "29 octobre 2026",
-    "end": "28 novembre 2026"
+    "start": "28 novembre 2026",
+    "end": "28 décembre 2026"
   },
   "stats": {
     "visites": 1,
-    "top_category": "Epilation",
-    "economies_chf": 65,
-    "economies_total_chf": 225
+    "top_category": "Massage",
+    "economies_chf": 80,
+    "economies_total_chf": 305
   },
   "visites": [
     {
-      "etab_name": "BLISS",
-      "category": "Epilation",
+      "etab_name": "CLARINS BOUTIQUE & SKIN SPA GENÈVE",
+      "category": "Massage",
       "canton": "Genève",
       "visit_count": 1,
-      "last_visit_fr": "26 novembre 2026",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/bliss.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/bliss/"
+      "last_visit_fr": "15 décembre 2026",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/clarins-boutique-geneve.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/clarins-boutique-geneve/"
     }
   ],
   "recos": [
     {
       "slot": "favorite_category",
-      "badge": "Encore plus de Epilation",
-      "etab_name": "FLEUR D’EPIDERME",
-      "category": "Epilation",
+      "badge": "Encore plus de Massage",
+      "etab_name": "Corps Sains",
+      "category": "Massage",
       "canton": "Genève",
       "night_only": false,
-      "blurb": "La maison de beauté A Fleur d'Épiderme, spécialiste soins de la peau et épilation définitive. Technicité médicale et douceur esthétique, sans compromis sur le résultat.",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/fleur-depiderme.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/fleur-depiderme/"
+      "blurb": "Le centre au quartier St-Gervais à Genève. Relooking, nutrithérapie et massages pour prendre soin du corps et de l'esprit en toute discrétion.",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/corps-sains.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/corps-sains/"
     },
     {
       "slot": "same_canton",
       "badge": "À deux pas de chez vous",
-      "etab_name": "CLINIQUE LA JOUVENCE GENÈVE",
+      "etab_name": "19th AVENUE - Versonnex",
       "category": "Soins Hommes",
       "canton": "Genève",
       "night_only": false,
-      "blurb": "La Clinique La Jouvence à Genève. Approche personnalisée selon chaque type de peau, conseils sur-mesure : la médecine esthétique à l'écoute.",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/clinique-la-jouvence-geneve.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/clinique-la-jouvence-geneve/"
+      "blurb": "19th Avenue, ligne genevoise imaginée par Pascale Combettes et Andreas Gleichweit en 2001. Quatre salons et quatre équipes : coloristes spécialisés, lissage, extensions et botox capillaire.",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/versonnex.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/versonnex/"
     },
     {
       "slot": "novelty",

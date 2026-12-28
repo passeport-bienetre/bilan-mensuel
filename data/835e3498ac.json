@@ -1,32 +1,41 @@
 {
   "name": "Gaëlle",
   "window": {
-    "start": "29 octobre 2026",
-    "end": "28 novembre 2026"
+    "start": "28 novembre 2026",
+    "end": "28 décembre 2026"
   },
   "stats": {
-    "visites": 1,
-    "top_category": "Soins Bio",
-    "economies_chf": 60,
-    "economies_total_chf": 200
+    "visites": 2,
+    "top_category": "Massage",
+    "economies_chf": 158,
+    "economies_total_chf": 358
   },
   "visites": [
     {
-      "etab_name": "Institut Biotiful",
-      "category": "Soins Bio",
+      "etab_name": "Spa La Santé, Bulles de Champagne",
+      "category": "Soins Duo",
       "canton": "Vaud",
       "visit_count": 1,
-      "last_visit_fr": "19 novembre 2026",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/institut-biotiful-2.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/institut-biotiful-2/"
+      "last_visit_fr": "22 décembre 2026",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/la-sante-a-champagne.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/la-sante-a-champagne/"
+    },
+    {
+      "etab_name": "INSTITUT ELO POUR SOI",
+      "category": "Massage",
+      "canton": "Vaud",
+      "visit_count": 1,
+      "last_visit_fr": "2 décembre 2026",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/institut-elo-pour-soi.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/institut-elo-pour-soi/"
     }
   ],
   "recos": [
     {
       "slot": "favorite_category",
-      "badge": "Encore plus de Soins Bio",
+      "badge": "Encore plus de Massage",
       "etab_name": "Bhumi",
-      "category": "Soins Bio",
+      "category": "Massage",
       "canton": "Vaud",
       "night_only": false,
       "blurb": "L'institut Bhumi mise sur la cosmétique naturelle et artisanale. Soins bio, ingrédients sourcés, atmosphère lumineuse : la beauté en mode conscient.",

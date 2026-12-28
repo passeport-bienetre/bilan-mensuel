@@ -1,41 +1,41 @@
 {
   "name": "Léa",
   "window": {
-    "start": "29 octobre 2026",
-    "end": "28 novembre 2026"
+    "start": "28 novembre 2026",
+    "end": "28 décembre 2026"
   },
   "stats": {
     "visites": 2,
-    "top_category": "Soins Hommes",
-    "economies_chf": 220,
-    "economies_total_chf": 796
+    "top_category": "Lausanne région",
+    "economies_chf": 180,
+    "economies_total_chf": 971
   },
   "visites": [
     {
-      "etab_name": "SPA DES BISSES 4 VALLÉES",
-      "category": "Future Maman",
-      "canton": "Valais",
-      "visit_count": 1,
-      "last_visit_fr": "13 novembre 2026",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/spa-hotel-nendaz-4-vallees.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/spa-hotel-nendaz-4-vallees/"
-    },
-    {
-      "etab_name": "Royal Savoy Hôtel & Spa",
-      "category": "Future Maman",
+      "etab_name": "Namasté",
+      "category": "Epilation",
       "canton": "Vaud",
       "visit_count": 1,
-      "last_visit_fr": "4 novembre 2026",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/royal-savoy-hotel-spa.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/royal-savoy-hotel-spa/"
+      "last_visit_fr": "23 décembre 2026",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/namaste.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/namaste/"
+    },
+    {
+      "etab_name": "Maison B",
+      "category": "Lausanne région",
+      "canton": null,
+      "visit_count": 1,
+      "last_visit_fr": "28 novembre 2026",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/maison-b.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/maison-b/"
     }
   ],
   "recos": [
     {
       "slot": "favorite_category",
-      "badge": "Encore plus de Soins Hommes",
+      "badge": "Encore plus de Lausanne région",
       "etab_name": "1er Acte Coiffure",
-      "category": "Soins Hommes",
+      "category": "Lausanne région",
       "canton": "Vaud",
       "night_only": false,
       "blurb": "Au cœur de Lausanne, le salon contemporain de Roberto et son équipe joue la tendance, le savoir-faire et le conseil sur-mesure, entre détente et identité.",
@@ -44,14 +44,14 @@
     },
     {
       "slot": "same_canton",
-      "badge": "À deux pas de chez vous",
-      "etab_name": "Bhumi",
-      "category": "Future Maman",
-      "canton": "Vaud",
+      "badge": "Une découverte pour vous",
+      "etab_name": "19th AVENUE - Versonnex",
+      "category": "Soins Hommes",
+      "canton": "Genève",
       "night_only": false,
-      "blurb": "L'institut Bhumi mise sur la cosmétique naturelle et artisanale. Soins bio, ingrédients sourcés, atmosphère lumineuse : la beauté en mode conscient.",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/biotonique-institut.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/biotonique-institut/"
+      "blurb": "19th Avenue, ligne genevoise imaginée par Pascale Combettes et Andreas Gleichweit en 2001. Quatre salons et quatre équipes : coloristes spécialisés, lissage, extensions et botox capillaire.",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/versonnex.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/versonnex/"
     },
     {
       "slot": "novelty",

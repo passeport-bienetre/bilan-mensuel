@@ -1,48 +1,48 @@
 {
   "name": "Hélène",
   "window": {
-    "start": "29 octobre 2026",
-    "end": "28 novembre 2026"
+    "start": "28 novembre 2026",
+    "end": "28 décembre 2026"
   },
   "stats": {
     "visites": 1,
-    "top_category": "Hôtels",
-    "economies_chf": 150,
-    "economies_total_chf": 150
+    "top_category": "Soins Hommes",
+    "economies_chf": 140,
+    "economies_total_chf": 290
   },
   "visites": [
     {
-      "etab_name": "LE ST-GERVAIS HÔTEL & SPA",
-      "category": "Hôtels",
-      "canton": null,
+      "etab_name": "LA VALLÉE SPA SUITES <Br> THE RITZ CARLTON HÔTEL DE LA PAIX",
+      "category": "Soins Hommes",
+      "canton": "Genève",
       "visit_count": 1,
-      "last_visit_fr": "16 novembre 2026",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/le-st-gervais-hotel-spa.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/le-st-gervais-hotel-spa/"
+      "last_visit_fr": "19 décembre 2026",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/lavalleespa.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/lavalleespa/"
     }
   ],
   "recos": [
     {
       "slot": "favorite_category",
-      "badge": "On pense que vous allez l'adorer",
-      "etab_name": "1er Acte Coiffure",
-      "category": "Hôtels",
-      "canton": "Vaud",
+      "badge": "Encore plus de Soins Hommes",
+      "etab_name": "19th AVENUE - Versonnex",
+      "category": "Soins Hommes",
+      "canton": "Genève",
       "night_only": false,
-      "blurb": "Au cœur de Lausanne, le salon contemporain de Roberto et son équipe joue la tendance, le savoir-faire et le conseil sur-mesure, entre détente et identité.",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/1er-acte-coiffure.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/1er-acte-coiffure/"
+      "blurb": "19th Avenue, ligne genevoise imaginée par Pascale Combettes et Andreas Gleichweit en 2001. Quatre salons et quatre équipes : coloristes spécialisés, lissage, extensions et botox capillaire.",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/versonnex.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/versonnex/"
     },
     {
       "slot": "same_canton",
-      "badge": "Une découverte pour vous",
-      "etab_name": "Atmosp'hair",
-      "category": "Soins Hommes",
-      "canton": "Vaud",
+      "badge": "À deux pas de chez vous",
+      "etab_name": "Corps Sains",
+      "category": "Future Maman",
+      "canton": "Genève",
       "night_only": false,
-      "blurb": "Le salon de Pully, calme et lumineux entre verdure et coteaux. Conseil personnalisé femmes et hommes, équipe en formation continue : la technique discrète.",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/atmosphair.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/atmosphair/"
+      "blurb": "Le centre au quartier St-Gervais à Genève. Relooking, nutrithérapie et massages pour prendre soin du corps et de l'esprit en toute discrétion.",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/corps-sains.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/corps-sains/"
     },
     {
       "slot": "novelty",

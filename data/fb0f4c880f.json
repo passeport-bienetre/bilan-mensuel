@@ -1,33 +1,24 @@
 {
   "name": "Aurélie",
   "window": {
-    "start": "29 octobre 2026",
-    "end": "28 novembre 2026"
+    "start": "28 novembre 2026",
+    "end": "28 décembre 2026"
   },
   "stats": {
-    "visites": 2,
+    "visites": 1,
     "top_category": "Future Maman",
-    "economies_chf": 230,
-    "economies_total_chf": 230
+    "economies_chf": 120,
+    "economies_total_chf": 350
   },
   "visites": [
     {
-      "etab_name": "Grand Hôtel du Lac",
-      "category": "Massage",
-      "canton": "Vaud",
-      "visit_count": 1,
-      "last_visit_fr": "26 novembre 2026",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/grand-hotel-du-lac.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/grand-hotel-du-lac/"
-    },
-    {
-      "etab_name": "Royal Savoy Hôtel & Spa",
+      "etab_name": "Le Mirador Resort & Spa",
       "category": "Future Maman",
       "canton": "Vaud",
       "visit_count": 1,
-      "last_visit_fr": "12 novembre 2026",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/royal-savoy-hotel-spa.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/royal-savoy-hotel-spa/"
+      "last_visit_fr": "22 décembre 2026",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/le-mirador-resort-spa.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/le-mirador-resort-spa/"
     }
   ],
   "recos": [

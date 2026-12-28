@@ -1,33 +1,24 @@
 {
   "name": "Soma",
   "window": {
-    "start": "29 octobre 2026",
-    "end": "28 novembre 2026"
+    "start": "28 novembre 2026",
+    "end": "28 décembre 2026"
   },
   "stats": {
-    "visites": 2,
+    "visites": 1,
     "top_category": "Soins Hommes",
-    "economies_chf": 160,
-    "economies_total_chf": 350
+    "economies_chf": 100,
+    "economies_total_chf": 450
   },
   "visites": [
     {
-      "etab_name": "Espace Beauté Sarah",
-      "category": "Epilation",
-      "canton": "Vaud",
-      "visit_count": 1,
-      "last_visit_fr": "4 novembre 2026",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/espace-beaute-sarah.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/espace-beaute-sarah/"
-    },
-    {
-      "etab_name": "Salon Privé Ecublens",
+      "etab_name": "Salon Privé Gare",
       "category": "Soins Hommes",
       "canton": "Vaud",
       "visit_count": 1,
-      "last_visit_fr": "3 novembre 2026",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/salon-prive-ecublens.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/salon-prive-ecublens/"
+      "last_visit_fr": "15 décembre 2026",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/salon-prive.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/salon-prive/"
     }
   ],
   "recos": [

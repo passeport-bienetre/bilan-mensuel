@@ -1,48 +1,48 @@
 {
   "name": "ANNE",
   "window": {
-    "start": "29 octobre 2026",
-    "end": "28 novembre 2026"
+    "start": "28 novembre 2026",
+    "end": "28 décembre 2026"
   },
   "stats": {
     "visites": 1,
-    "top_category": "Massage",
-    "economies_chf": 80,
-    "economies_total_chf": 80
+    "top_category": "Future Maman",
+    "economies_chf": 60,
+    "economies_total_chf": 140
   },
   "visites": [
     {
-      "etab_name": "CLARINS BOUTIQUE & SKIN SPA VESENAZ",
-      "category": "Massage",
-      "canton": "Genève",
+      "etab_name": "Serenityblue",
+      "category": "Future Maman",
+      "canton": "Neuchâtel",
       "visit_count": 1,
-      "last_visit_fr": "14 novembre 2026",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/clarins-boutique-skin-spa-vesenaz.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/clarins-boutique-skin-spa-vesenaz/"
+      "last_visit_fr": "10 décembre 2026",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/serenityblue.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/serenityblue/"
     }
   ],
   "recos": [
     {
       "slot": "favorite_category",
-      "badge": "Encore plus de Massage",
-      "etab_name": "Corps Sains",
-      "category": "Massage",
-      "canton": "Genève",
+      "badge": "Encore plus de Future Maman",
+      "etab_name": "COMME SUR UN NUAGE",
+      "category": "Future Maman",
+      "canton": "Neuchâtel",
       "night_only": false,
-      "blurb": "Le centre au quartier St-Gervais à Genève. Relooking, nutrithérapie et massages pour prendre soin du corps et de l'esprit en toute discrétion.",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/corps-sains.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/corps-sains/"
+      "blurb": "Le centre de Typhaine Bessey, dix ans d'expérience entre spa hôtelier et bains thermaux. Formée en Ayurveda et aromathérapie, elle mise sur des cosmétiques sains.",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/comme-sur-un-nuage.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/comme-sur-un-nuage/"
     },
     {
       "slot": "same_canton",
       "badge": "À deux pas de chez vous",
-      "etab_name": "CLINIQUE LA JOUVENCE GENÈVE",
+      "etab_name": "CLINIQUE LA JOUVENCE NEUCHÂTEL",
       "category": "Soins Hommes",
-      "canton": "Genève",
+      "canton": "Neuchâtel",
       "night_only": false,
-      "blurb": "La Clinique La Jouvence à Genève. Approche personnalisée selon chaque type de peau, conseils sur-mesure : la médecine esthétique à l'écoute.",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/clinique-la-jouvence-geneve.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/clinique-la-jouvence-geneve/"
+      "blurb": "La Clinique La Jouvence à Neuchâtel. Approche personnalisée selon chaque type de peau, conseils sur-mesure : la médecine esthétique à l'écoute.",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/clinique-la-jouvence-neuchatel.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/clinique-la-jouvence-neuchatel/"
     },
     {
       "slot": "novelty",

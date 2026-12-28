@@ -1,33 +1,34 @@
 {
   "name": "Suzanne",
   "window": {
-    "start": "30 mai 2026",
-    "end": "29 juin 2026"
+    "start": "28 novembre 2026",
+    "end": "28 décembre 2026"
   },
   "stats": {
     "visites": 1,
-    "top_category": "Soins Hommes",
-    "economies_chf": 45,
-    "economies_total_chf": 224
+    "top_category": "Massage",
+    "economies_chf": 90,
+    "economies_total_chf": 321
   },
   "visites": [
     {
-      "etab_name": "LES BAINS PUBLICS",
-      "category": "Soins Hommes",
+      "etab_name": "Les Sources des Alpes",
+      "category": "Massage",
       "canton": "Valais",
       "visit_count": 1,
-      "last_visit_fr": "6 juin 2026",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/les-bains-publics.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/les-bains-publics/"
+      "last_visit_fr": "26 décembre 2026",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/les-sources-des-alpes-3.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/les-sources-des-alpes-3/"
     }
   ],
   "recos": [
     {
       "slot": "favorite_category",
-      "badge": "Encore plus de Soins Hommes",
+      "badge": "Encore plus de Massage",
       "etab_name": "Chandolin Boutique Hôtel",
-      "category": "Soins Hommes",
+      "category": "Massage",
       "canton": "Valais",
+      "night_only": false,
       "blurb": "L'Altitude Wellness du Chandolin Boutique Hotel, à 2000m d'altitude. Hammam, sauna, baie vitrée panoramique et soins signature Belle Luce en sommet valaisan.",
       "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/chandolin-boutique-hotel.jpg",
       "etab_url_public": "https://www.bodypass.ch/etablissements/chandolin-boutique-hotel/"
@@ -38,6 +39,7 @@
       "etab_name": "Chanelle and Co.",
       "category": "Epilation",
       "canton": "Valais",
+      "night_only": false,
       "blurb": "L'espace beauté Chanelle&co. Soins du visage adaptés à chaque type de peau dans une ambiance reposante, la pause beauté à la carte.",
       "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/chanelle-and-co.jpg",
       "etab_url_public": "https://www.bodypass.ch/etablissements/chanelle-and-co/"
@@ -45,12 +47,13 @@
     {
       "slot": "novelty",
       "badge": "Nouveauté du réseau",
-      "etab_name": "HÔTEL BORSARI",
-      "category": "Hôtels",
-      "canton": "Valais",
-      "blurb": "L'Hôtel Borsari, niché au cœur des Alpes près de Martigny. Chambres aux murs de béton teinté main, palette chaude : un refuge pour suspendre le temps.",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/bpnight-hotel-borsari.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/bpnight-hotel-borsari/"
+      "etab_name": "CLARINS BOUTIQUE & SKIN SPA VEVEY",
+      "category": "Massage",
+      "canton": null,
+      "night_only": false,
+      "blurb": null,
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/boutique-skin-spa-clarins-vevey.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/boutique-skin-spa-clarins-vevey/"
     }
   ]
 }

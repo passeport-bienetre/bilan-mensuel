@@ -1,32 +1,50 @@
 {
   "name": "Karoline",
   "window": {
-    "start": "29 octobre 2026",
-    "end": "28 novembre 2026"
+    "start": "28 novembre 2026",
+    "end": "28 décembre 2026"
   },
   "stats": {
-    "visites": 1,
-    "top_category": "Coiffeur",
-    "economies_chf": 70,
-    "economies_total_chf": 70
+    "visites": 3,
+    "top_category": "Soins Hommes",
+    "economies_chf": 285,
+    "economies_total_chf": 355
   },
   "visites": [
     {
-      "etab_name": "Le Passage",
-      "category": "Coiffeur",
+      "etab_name": "Lumen Spa & Wellness",
+      "category": "Massage",
+      "canton": "Valais",
+      "visit_count": 1,
+      "last_visit_fr": "18 décembre 2026",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/lumen-spa-wellness.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/lumen-spa-wellness/"
+    },
+    {
+      "etab_name": "Urban Spa",
+      "category": "Massage",
+      "canton": "Fribourg",
+      "visit_count": 1,
+      "last_visit_fr": "16 décembre 2026",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/urban-spa.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/urban-spa/"
+    },
+    {
+      "etab_name": "Le Mirador Resort & Spa",
+      "category": "Future Maman",
       "canton": "Vaud",
       "visit_count": 1,
-      "last_visit_fr": "24 novembre 2026",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/le-passage.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/le-passage/"
+      "last_visit_fr": "3 décembre 2026",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/le-mirador-resort-spa.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/le-mirador-resort-spa/"
     }
   ],
   "recos": [
     {
       "slot": "favorite_category",
-      "badge": "Encore plus de Coiffeur",
+      "badge": "Encore plus de Soins Hommes",
       "etab_name": "1er Acte Coiffure",
-      "category": "Coiffeur",
+      "category": "Soins Hommes",
       "canton": "Vaud",
       "night_only": false,
       "blurb": "Au cœur de Lausanne, le salon contemporain de Roberto et son équipe joue la tendance, le savoir-faire et le conseil sur-mesure, entre détente et identité.",

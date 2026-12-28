@@ -1,75 +1,48 @@
 {
   "name": "Eunsuk",
   "window": {
-    "start": "29 octobre 2026",
-    "end": "28 novembre 2026"
+    "start": "28 novembre 2026",
+    "end": "28 décembre 2026"
   },
   "stats": {
-    "visites": 4,
+    "visites": 1,
     "top_category": "Massage",
-    "economies_chf": 345,
-    "economies_total_chf": 345
+    "economies_chf": 160,
+    "economies_total_chf": 505
   },
   "visites": [
     {
-      "etab_name": "Saai Nam Massage - Manor",
+      "etab_name": "Chalet Royalp Hôtel & Spa",
       "category": "Massage",
-      "canton": "Genève",
+      "canton": "Vaud",
       "visit_count": 1,
-      "last_visit_fr": "18 novembre 2026",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/saai-nam-massage-manor.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/saai-nam-massage-manor/"
-    },
-    {
-      "etab_name": "CLARINS BOUTIQUE & SKIN SPA GENÈVE",
-      "category": "Massage",
-      "canton": "Genève",
-      "visit_count": 1,
-      "last_visit_fr": "18 novembre 2026",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/clarins-boutique-geneve.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/clarins-boutique-geneve/"
-    },
-    {
-      "etab_name": "Les Sources des Alpes",
-      "category": "Massage",
-      "canton": "Valais",
-      "visit_count": 1,
-      "last_visit_fr": "1 novembre 2026",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/les-sources-des-alpes-3.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/les-sources-des-alpes-3/"
-    },
-    {
-      "etab_name": "Thaiotop",
-      "category": "Soins Duo",
-      "canton": "Genève",
-      "visit_count": 1,
-      "last_visit_fr": "29 octobre 2026",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/thaiotop-3.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/thaiotop-3/"
+      "last_visit_fr": "12 décembre 2026",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/chalet-royalp-hotel-spa.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/chalet-royalp-hotel-spa/"
     }
   ],
   "recos": [
     {
       "slot": "favorite_category",
       "badge": "Encore plus de Massage",
-      "etab_name": "Corps Sains",
+      "etab_name": "Bhumi",
       "category": "Massage",
-      "canton": "Genève",
+      "canton": "Vaud",
       "night_only": false,
-      "blurb": "Le centre au quartier St-Gervais à Genève. Relooking, nutrithérapie et massages pour prendre soin du corps et de l'esprit en toute discrétion.",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/corps-sains.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/corps-sains/"
+      "blurb": "L'institut Bhumi mise sur la cosmétique naturelle et artisanale. Soins bio, ingrédients sourcés, atmosphère lumineuse : la beauté en mode conscient.",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/biotonique-institut.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/biotonique-institut/"
     },
     {
       "slot": "same_canton",
       "badge": "À deux pas de chez vous",
-      "etab_name": "CLINIQUE LA JOUVENCE GENÈVE",
+      "etab_name": "1er Acte Coiffure",
       "category": "Soins Hommes",
-      "canton": "Genève",
+      "canton": "Vaud",
       "night_only": false,
-      "blurb": "La Clinique La Jouvence à Genève. Approche personnalisée selon chaque type de peau, conseils sur-mesure : la médecine esthétique à l'écoute.",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/clinique-la-jouvence-geneve.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/clinique-la-jouvence-geneve/"
+      "blurb": "Au cœur de Lausanne, le salon contemporain de Roberto et son équipe joue la tendance, le savoir-faire et le conseil sur-mesure, entre détente et identité.",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/1er-acte-coiffure.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/1er-acte-coiffure/"
     },
     {
       "slot": "novelty",
