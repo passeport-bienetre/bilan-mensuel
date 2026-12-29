@@ -1,16 +1,25 @@
 {
   "name": "Melanie",
   "window": {
-    "start": "28 novembre 2026",
-    "end": "28 décembre 2026"
+    "start": "29 novembre 2026",
+    "end": "29 décembre 2026"
   },
   "stats": {
-    "visites": 1,
-    "top_category": "Coiffeur",
-    "economies_chf": 100,
-    "economies_total_chf": 330
+    "visites": 2,
+    "top_category": "Soins Hommes",
+    "economies_chf": 190,
+    "economies_total_chf": 420
   },
   "visites": [
+    {
+      "etab_name": "SPA TRES LUNAS",
+      "category": "Soins Hommes",
+      "canton": "Berne",
+      "visit_count": 1,
+      "last_visit_fr": "28 décembre 2026",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/_default.jpg",
+      "etab_url_public": null
+    },
     {
       "etab_name": "Vogue La Coiffure",
       "category": "Coiffeur",
@@ -24,18 +33,7 @@
   "recos": [
     {
       "slot": "favorite_category",
-      "badge": "Encore plus de Coiffeur",
-      "etab_name": "1er Acte Coiffure",
-      "category": "Coiffeur",
-      "canton": "Vaud",
-      "night_only": false,
-      "blurb": "Au cœur de Lausanne, le salon contemporain de Roberto et son équipe joue la tendance, le savoir-faire et le conseil sur-mesure, entre détente et identité.",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/1er-acte-coiffure.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/1er-acte-coiffure/"
-    },
-    {
-      "slot": "same_canton",
-      "badge": "Une découverte pour vous",
+      "badge": "Encore plus de Soins Hommes",
       "etab_name": "19th AVENUE - Versonnex",
       "category": "Soins Hommes",
       "canton": "Genève",
@@ -43,6 +41,17 @@
       "blurb": "19th Avenue, ligne genevoise imaginée par Pascale Combettes et Andreas Gleichweit en 2001. Quatre salons et quatre équipes : coloristes spécialisés, lissage, extensions et botox capillaire.",
       "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/versonnex.jpg",
       "etab_url_public": "https://www.bodypass.ch/etablissements/versonnex/"
+    },
+    {
+      "slot": "same_canton",
+      "badge": "Une découverte pour vous",
+      "etab_name": "1er Acte Coiffure",
+      "category": "Soins Hommes",
+      "canton": "Vaud",
+      "night_only": false,
+      "blurb": "Au cœur de Lausanne, le salon contemporain de Roberto et son équipe joue la tendance, le savoir-faire et le conseil sur-mesure, entre détente et identité.",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/1er-acte-coiffure.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/1er-acte-coiffure/"
     },
     {
       "slot": "novelty",
